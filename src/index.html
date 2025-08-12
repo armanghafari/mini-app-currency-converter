@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wdth,wght@75..125,200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="output.css">
+    <title>Currency Converter</title>
+</head>
+<body class=" mozilla-headline bg-slate-100">
+    <header class="flex justify-center border">
+        <a href="https://github.com/armanghafari"><img src="assets/ChatGPT Image Jul 30, 2025, 08_28_26 PM.png" alt="logo site" class=" w-32 h-32 block sm:w-52 sm:h-48"></a>
+    </header>
+
+    <main class="container mx-auto flex flex-col items-center justify-center">
+        <div id="div-show-hide" class="mt-6">
+            <button id="button-show-hide" class="bg-blue-300 w-32 h-8 rounded-md md:w-52 md:h-10 font-bold">show</button>
+        </div>
+        <div class="wrapper w-11/12 max-w-[25em] bg-zinc-300 mt-16 p-[2em] rounded-lg">
+            <div class="app-details flex flex-col items-center">
+                <span class="material-symbols-outlined text-6xl mb-1">
+                currency_exchange
+                </span>
+                <h1 class="app-title text-2xl uppercase mb-5">currency converter</h1>
+            </div>
+            <div class="dropdowns grid grid-cols-2 mt-4 gap-4 mx-5">
+            <label for="amount" class="col-span-2">Amount:</label>
+            <input type="number" id="amount" placeholder="number" class="col-span-2 bg-transparent border-b-2 border-black outline-none">
+                <select id="from-currency-select"></select>
+                <select id="to-currency-select"></select>
+                <button id="convert-buttom" class="col-span-2">convert</button>
+            </div>
+            
+        </div>
+    </main>
+    
+</body>
+</html>
