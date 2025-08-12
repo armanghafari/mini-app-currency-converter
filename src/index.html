@@ -12,14 +12,14 @@
 </head>
 <body class=" mozilla-headline bg-slate-100">
     <header class="flex justify-center border">
-        <a href="https://github.com/armanghafari"><img src="assets/ChatGPT Image Jul 30, 2025, 08_28_26 PM.png" alt="logo site" class=" w-32 h-32 block sm:w-52 sm:h-48"></a>
+        <a href="https://github.com/armanghafari"><img src="assets/ChatGPT Image Jul 30, 2025, 08_28_26 PM.png" alt="logo site" class=" w-32 h-32 block sm:w-48 sm:h-40"></a>
     </header>
 
     <main class="container mx-auto flex flex-col items-center justify-center">
         <div id="div-show-hide" class="mt-6">
-            <button id="button-show-hide" class="bg-blue-300 w-32 h-8 rounded-md md:w-52 md:h-10 font-bold">show</button>
+            <button id="button-show-hide" class="bg-[#deb887] w-32 h-8 rounded-md md:w-52 md:h-10 font-bold">show</button>
         </div>
-        <div class="wrapper w-11/12 max-w-[25em] bg-zinc-300 mt-16 p-[2em] rounded-lg">
+        <div class="wrapper w-11/12 max-w-[25em] bg-zinc-300 mt-12 md:mt-7 p-[2em] rounded-lg hidden">
             <div class="app-details flex flex-col items-center">
                 <span class="material-symbols-outlined text-6xl mb-1">
                 currency_exchange
@@ -27,15 +27,19 @@
                 <h1 class="app-title text-2xl uppercase mb-5">currency converter</h1>
             </div>
             <div class="dropdowns grid grid-cols-2 mt-4 gap-4 mx-5">
-            <label for="amount" class="col-span-2">Amount:</label>
-            <input type="number" id="amount" placeholder="number" class="col-span-2 bg-transparent border-b-2 border-black outline-none">
+            <label for="amount" class="col-span-2 font-semibold">Amount:</label>
+            <input type="number" id="amount" placeholder="number" class="col-span-2 bg-transparent border-b-2 border-black outline-none text-[1.2em] mb-[1em] pl-1">
                 <select id="from-currency-select"></select>
                 <select id="to-currency-select"></select>
-                <button id="convert-buttom" class="col-span-2">convert</button>
+                <button id="convert-buttom" class="col-span-2 text-xl rounded-2xl bg-[#deb887] py-2 mt-3 font-semibold hover:bg-zinc-400 tr uppercase">convert</button>
+                <p id="result" class="col-span-2 text-[1.2em] text-center mt-3 bg-zinc-400 py-2 rounded-sm"></p>
             </div>
             
         </div>
     </main>
     
+    <script src="currency-code.js"></script>
+    <script src="api-key.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
